@@ -83,3 +83,74 @@ The dataset contains **9,994 rows** and **12 columns** spanning order dates from
 ## Author
 
 - **[Your Name]** — [Your GitHub / LinkedIn Link]
+
+---
+
+## Additional Workbook: `Supermarket Sales Analysis Dashboard (V.2).xlsx`
+
+An interactive Excel dashboard built on the **BlinkIT Grocery Data** sheet, covering **8,523 product-outlet records** across **12 columns**, with drill-down details (`Detail1`), summary pivot tables (`Sheet1` — 6 charts), and a dashboard layout (`Sheet2` — 4 charts).
+
+### Dataset Overview (`BlinkIT Grocery Data`)
+
+| Column | Description | Data Type |
+| :--- | :--- | :--- |
+| `Item Fat Content` | Fat content classification (`Low Fat`, `Regular`, `LF`, `reg`) | Text |
+| `Item Identifier` | Unique product code | Text |
+| `Item Type` | Product category (16 item types) | Text |
+| `Outlet Establishment Year` | Year the outlet opened | Numeric (Integer) |
+| `Outlet Identifier` | Unique outlet code | Text |
+| `Outlet Location Type` | City tier (`Tier 1`, `Tier 2`, `Tier 3`) | Text |
+| `Outlet Size` | Store size (`Small`, `Medium`, `High`) | Text |
+| `Outlet Type` | Store format (`Supermarket Type1/2/3`, `Grocery Store`) | Text |
+| `Item Visibility` | Shelf visibility share of the item | Numeric (Decimal) |
+| `Item Weight` | Weight of the product | Numeric (Decimal) |
+| `Sales` | Item sales value | Numeric (Decimal) |
+| `Rating` | Customer rating (1–5) | Numeric (Integer) |
+
+### Key Summary Metrics & Findings (From `Sheet1`)
+
+- **Total Sales:** `1,201,681.49`
+- **Average Sales:** `140.99` | **Median Sales:** `143.01`
+- **Sales Range:** `31.29` (Min) – `266.89` (Max)
+- **Average Item Visibility:** `0.0661` (`6.61%`)
+- **Top 4 Categories Share:** `50.60%` (Remaining 12 categories: `49.40%`)
+
+### Sales by Top Categories (`Item Type`)
+
+| Item Type | Total Sales | Share of Total |
+| :--- | ---: | ---: |
+| Fruits and Vegetables | 178,124.08 | 14.82% |
+| Snack Foods | 175,433.92 | 14.60% |
+| Household | 135,976.53 | 11.32% |
+| Frozen Foods | 118,558.88 | 9.87% |
+| Dairy | 101,276.46 | 8.43% |
+| Canned | 90,706.73 | 7.55% |
+| Baking Goods | 81,894.74 | 6.82% |
+| Other Categories (9) | 319,709.15 | 26.61% |
+| **Grand Total** | **1,201,681.49** | **100.00%** |
+
+### Sales by Outlet Type
+
+| Outlet Type | Total Sales |
+| :--- | ---: |
+| Supermarket Type1 | 787,549.89 |
+| Grocery Store | 151,939.15 |
+| Supermarket Type2 | 131,477.78 |
+| Supermarket Type3 | 130,714.67 |
+| **Grand Total** | **1,201,681.49** |
+
+### Sales by Item Fat Content
+
+| Item Fat Content | Total Sales |
+| :--- | ---: |
+| Low Fat | 732,462.58 |
+| Regular | 409,413.12 |
+| LF | 43,857.11 |
+| reg | 15,948.68 |
+| **Grand Total** | **1,201,681.49** |
+
+### Workbook Notes
+
+- **`Detail1`:** Pivot drill-down sheet capturing **152 records** for *Fruits and Vegetables* sold in *Grocery Store* outlets.
+- **Data Cleaning Opportunity:** `Item Fat Content` contains unstandardized labels (`LF` vs. `Low Fat`, `reg` vs. `Regular`) that can be merged to tighten reporting.
+- **Tab Naming:** Renaming `Sheet1` (e.g., `Summary & Pivots`) and `Sheet2` (e.g., `Dashboard`) will make the workbook easier to navigate.
